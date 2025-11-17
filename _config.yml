@@ -1,8 +1,8 @@
 # ──────────────────────────────
 # Site Configuration
 # ──────────────────────────────
-title: "Project 2 – Image Homography and Warping"
-description: "Comparison of Homography, Triangular Mesh, and Thin Plate Spline Warping"
+title: "Project 3"
+description: "Lightweight banana detection, Non-Maximum Suppression, and zero-shot HOI analysis"
 remote_theme: daattali/beautiful-jekyll
 
 markdown: kramdown
@@ -38,7 +38,6 @@ custom-css:
 # ──────────────────────────────
 navbar-links:
   Home: "index.md"
-  Source Code: "https://github.com/YOUR-USERNAME/YOUR-REPO"
   About:
     - "About the Project": "index.md#project-overview"
     - "Contact": "mailto:Joseph.D.Janicki@gmail.com"
