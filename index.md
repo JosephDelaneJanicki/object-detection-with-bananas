@@ -138,8 +138,8 @@ The dataset is simple and controlled, which becomes important later.
 - This led to the decision to try a **lower learning rate** and **more epochs** for Run 2.
 </details>
 
-<img src="images/10epoch,001learnrateTrainLoss.png" width="130">
-<img src="images/10epoch,001learnrateBoxLoss.png" width="130">
+<img src="images/10epoch,001learnrateTrainLoss.png" width="300">
+<img src="images/10epoch,001learnrateBoxLoss.png" width="300">
 
 ---
 
@@ -154,8 +154,8 @@ The dataset is simple and controlled, which becomes important later.
 - Decision: For Run 3, use **early stopping** around epoch 15–16 and slightly adjust LR.
 </details>
 
-<img src="images/20epoch,0005learnrateTrainLoss.png" width="130">
-<img src="images/20epoch,0005learnrateBoxLoss.png" width="130">
+<img src="images/20epoch,0005learnrateTrainLoss.png" width="300">
+<img src="images/20epoch,0005learnrateBoxLoss.png" width="300">
 
 ---
 
@@ -169,8 +169,8 @@ The dataset is simple and controlled, which becomes important later.
 - It confirmed the “best epoch” zone was ~15.
 </details>
 
-<img src="images/run2andahalftrainval.png" width="130">
-<img src="images/run2andahalfBox.png" width="130">
+<img src="images/run2andahalftrainval.png" width="300">
+<img src="images/run2andahalfBox.png" width="300">
 
 ---
 
@@ -184,8 +184,8 @@ The dataset is simple and controlled, which becomes important later.
 - this indicates a better model lies in the previous learning rate at 16 epochs rather then 20  
 </details>
 
-<img src="images/15epoch,0007learnrateTrainLoss.png" width="130">
-<img src="images/15epoch,0007learnrateBoxLoss.png" width="130">
+<img src="images/15epoch,0007learnrateTrainLoss.png" width="300">
+<img src="images/15epoch,0007learnrateBoxLoss.png" width="300">
 
 ---
 
@@ -202,13 +202,13 @@ The dataset is simple and controlled, which becomes important later.
   - The impact of early stopping  
 </details>
 
-<img src="images/16epoch,0005learnratetrainvalLossbestrun.png" width="130">
-<img src="images/16epoch,0005learnrateBoxLossbestrun.png" width="130">
+<img src="images/16epoch,0005learnratetrainvalLossbestrun.png" width="300">
+<img src="images/16epoch,0005learnrateBoxLossbestrun.png" width="300">
 
 ---
 ## banana results
 
-<img src="images/5Bananas.png" width="130">
+<img src="images/5Bananas.png" width="300">
 
 ---
 ## Custom Image Results
@@ -233,12 +233,12 @@ The dataset is simple and controlled, which becomes important later.
 - Any deviation in color, shape, or illumination breaks the learned pattern.  
 </details>
 
-<img src="images/intactbananaondesk.png" width="130">
-<img src="images/airbornbanana.png" width="130">
-<img src="images/fullypeeledbanana.png" width="130">
-<img src="images/partiallypeeledbanana.png" width="130">
-<img src="images/pcbanana.png" width="130">
-<img src="images/thumbsupinfrontofbanana.png" width="130">
+<img src="images/intactbananaondesk.png" width="300">
+<img src="images/airbornbanana.png" width="300">
+<img src="images/fullypeeledbanana.png" width="300">
+<img src="images/partiallypeeledbanana.png" width="300">
+<img src="images/pcbanana.png" width="300">
+<img src="images/thumbsupinfrontofbanana.png" width="300">
 
 ---
 
@@ -278,8 +278,8 @@ However, the dataset made comparison tricky—because:
 So to meaningfully demonstrate NMS behavior, **synthetic overlapping boxes** were added.
 </details>
 
-<img src="images/visualizenmsonvalimage.png" width="130">
-<img src="images/customvstorchvision.png" width="130">
+<img src="images/visualizenmsonvalimage.png" width="300">
+<img src="images/customvstorchvision.png" width="300">
 
 ---
 
@@ -309,11 +309,11 @@ NMS is simple and efficient, but not perfect.
 - Mounted police officer  
 - Person riding a bicycle  
 
-<img src="images/manonhorse.jpg" width="130">
-<img src="images/bike.jpg" width="130">
-<img src="images/motorcycle.jpg" width="130">
-<img src="images/sittingonbed.jpg" width="130">
-<img src="images/manwithumbrella.jpg" width="130">
+<img src="images/manonhorse.jpg" width="300">
+<img src="images/bike.jpg" width="300">
+<img src="images/motorcycle.jpg" width="300">
+<img src="images/sittingonbed.jpg" width="300">
+<img src="images/manwithumbrella.jpg" width="300">
 
 ---
 
